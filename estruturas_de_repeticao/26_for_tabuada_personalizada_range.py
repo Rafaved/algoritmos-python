@@ -39,7 +39,7 @@ resultado_maior_100 = 0
 
 if passo <= 0:
     print("Passo inválido: o valor do passo deve ser maior que zero.")
-if multiplicador_inicial  > multiplicador_final:
+elif multiplicador_inicial  > multiplicador_final:
     print("Intervalo inválido: o multiplicador inicial não pode ser maior que o final.")
 else:
     for i in range(multiplicador_inicial,multiplicador_final + 1,passo):
